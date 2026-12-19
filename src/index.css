@@ -1,0 +1,52 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 84px;
+    font-family: 'Inter', system-ui, sans-serif;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Poppins', system-ui, sans-serif;
+  }
+
+  body {
+    overflow-x: hidden;
+  }
+}
+
+@layer components {
+  .container-custom {
+    @apply mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8;
+  }
+
+  .section-padding {
+    @apply py-16 md:py-24;
+  }
+
+  .section-eyebrow {
+    @apply inline-flex items-center gap-2 rounded-full bg-brand-sky px-4 py-1.5 text-xs font-semibold uppercase tracking-wider text-brand-deep ring-1 ring-brand-aqua/20;
+  }
+
+  .section-title {
+    @apply mt-4 text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl lg:text-[2.6rem] lg:leading-tight;
+  }
+
+  .section-subtitle {
+    @apply mx-auto mt-3 max-w-2xl text-base text-slate-600 sm:text-lg;
+  }
+}
+
+/* Subtle water-drop dot grid background */
+.water-pattern {
+  background-image: radial-gradient(rgba(14, 165, 233, 0.14) 1.25px, transparent 1.25px);
+  background-size: 24px 24px;
+}
+
+.water-pattern-light {
+  background-image: radial-gradient(rgba(255, 255, 255, 0.12) 1.25px, transparent 1.25px);
+  background-size: 26px 26px;
+}
